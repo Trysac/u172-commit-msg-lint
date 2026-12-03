@@ -47,6 +47,10 @@ assert fixed == "fix: correct rounding"
 
 This utility provides an exact grammar-based Conventional Commits 1.0.0 implementation without requiring a Node.js toolchain, and offers safe, deterministic fix suggestions that only apply if they result in a clean lint.
 
+## Agent skill
+
+`skill/commit-msg-lint/` is an Agent Skill (`SKILL.md`) for Claude Code, Codex and Cursor. Copy the folder into your agent's skills directory and ask it to check or write a commit message. It bundles the ten rules (C001-C010) and safe fix suggestions in a standalone `scripts/commit_lint.py`, so it needs no installation and no network; `references/` documents each rule and shows how to wire your own `commit-msg` hook. Options cover allowed types and scopes, required scope and header length.
+
 ## Security
 
 See [docs/SECURITY.md](docs/SECURITY.md) for details on the threat model.
